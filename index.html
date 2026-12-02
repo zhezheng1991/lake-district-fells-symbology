@@ -1,1 +1,31 @@
-<!doctype html><meta charset="utf-8"><title>ArcGIS Nova</title>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ArcGIS Nova app</title>
+    <script src="./runtime/locale.js"></script>
+    <script src="./runtime/theme.js"></script>
+    <link id="app-arcgis-theme" rel="stylesheet" />
+    <link rel="stylesheet" href="./runtime/shell.css" />
+    <style id="app-design-style"></style>
+  </head>
+  <body>
+    <header class="app-header" id="app-header" hidden>
+      <div class="app-identity">
+        <h1 id="app-title"></h1>
+        <p id="app-subtitle" hidden></p>
+      </div>
+      <section class="app-region app-region-header" id="app-region-header" hidden></section>
+    </header>
+    <main class="app-main">
+      <aside class="app-region app-region-left" id="app-region-left" hidden></aside>
+      <div id="app-view"></div>
+      <aside class="app-region app-region-right" id="app-region-right" hidden></aside>
+    </main>
+    <footer class="app-region app-region-footer" id="app-region-footer" hidden></footer>
+    <p id="app-error" hidden></p>
+    <script type="module" src="https://js.arcgis.com/5.2.4/"></script>
+    <script type="module" src="./runtime/auth.js"></script>
+  </body>
+</html>

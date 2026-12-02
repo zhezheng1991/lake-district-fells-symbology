@@ -1,0 +1,146 @@
+{
+  "operationalLayers": [
+    {
+      "id": "1a234b5c488-layer-2",
+      "title": "Lake District Fells",
+      "url": "https://services2.arcgis.com/j80Jz20at6Bi0thr/arcgis/rest/services/Lake_District_Fells/FeatureServer/0",
+      "itemId": "82227201232f43149f4423cb3b2aa44b",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "visualVariables": [
+              {
+                "type": "sizeInfo",
+                "field": "Metres",
+                "legendOptions": {
+                  "title": "Height (m)"
+                },
+                "stops": [
+                  {
+                    "label": "37 m",
+                    "size": 7,
+                    "value": 37
+                  },
+                  {
+                    "label": "978 m",
+                    "size": 30,
+                    "value": 978.07
+                  }
+                ]
+              },
+              {
+                "type": "colorInfo",
+                "field": "Drop_",
+                "legendOptions": {
+                  "title": "Prominence (m)"
+                },
+                "stops": [
+                  {
+                    "color": [
+                      33,
+                      102,
+                      172,
+                      255
+                    ],
+                    "label": "Low",
+                    "value": 0
+                  },
+                  {
+                    "color": [
+                      247,
+                      247,
+                      247,
+                      255
+                    ],
+                    "value": 456.1
+                  },
+                  {
+                    "color": [
+                      178,
+                      24,
+                      43,
+                      255
+                    ],
+                    "label": "High",
+                    "value": 912.2
+                  }
+                ]
+              }
+            ],
+            "symbol": {
+              "type": "esriSMS",
+              "color": [
+                33,
+                102,
+                172,
+                255
+              ],
+              "angle": 0,
+              "xoffset": 0,
+              "yoffset": 0,
+              "size": 9,
+              "style": "esriSMSTriangle",
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "world-hillshade-layer",
+        "showLegend": false,
+        "opacity": 1,
+        "title": "World Hillshade",
+        "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer",
+        "visibility": true,
+        "layerType": "ArcGISTiledMapServiceLayer"
+      },
+      {
+        "id": "topo-vector-base-layer",
+        "opacity": 1,
+        "title": "World Topo",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/7dc6cea0b1764a1f9af2e679f642f0f5/resources/styles/root.json"
+      }
+    ],
+    "title": "Topographic"
+  },
+  "authoringApp": "ArcGIS API for JavaScript",
+  "authoringAppVersion": "5.2",
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "timeZone": "system",
+  "version": "2.38",
+  "initialState": {
+    "viewpoint": {
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100
+        },
+        "xmin": -402926.68553977495,
+        "ymin": 7200126.496590973,
+        "xmax": -288253.13848890003,
+        "ymax": 7337951.880027814
+      }
+    }
+  }
+}

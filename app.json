@@ -1,0 +1,118 @@
+{
+  "version": "0.5",
+  "kind": "app",
+  "generatedAt": "2026-12-02T03:03:06.359Z",
+  "item": {
+    "title": "Lake District Fells Symbology"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "analysis",
+    "showHeader": false,
+    "theme": {
+      "mode": "light"
+    },
+    "layout": {
+      "right": {
+        "hidden": false,
+        "width": "330px",
+        "title": "Fell symbology",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "fell-ramp-controls",
+            "title": "Prominence color ramp"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "fell-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "behaviors": [
+      {
+        "id": "fell-ramp-controls",
+        "label": "Lake District Fell color-ramp controls",
+        "bundlePath": "./src/behaviors/fell-ramp-controls.js",
+        "sourceSha256": "9219028839bf6cdecd57ba5cfd3011ceb8898e4e0c7d27484dd018259989390d",
+        "modulePaths": [],
+        "config": {
+          "layerId": "1a234b5c488-layer-2",
+          "heightField": "Metres",
+          "prominenceField": "Drop_",
+          "minHeight": 37,
+          "maxHeight": 978.07,
+          "minProminence": 0,
+          "maxProminence": 912.2
+        },
+        "mounts": [
+          "fell-ramp-controls"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-02T03:06:09.898Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "debce05d-6da5-466f-bc2c-d822240f7800",
+    "presentationMode": "app",
+    "appStylesheet": "src/styles/app.css",
+    "runtime": {
+      "build": "ee55d1477a1109bcc9924073d9ab6f5a4396c452b4c8b01dd4bb5c93cc6b8702",
+      "revision": 38,
+      "sdkVersion": "5.2.4",
+      "files": {
+        "index.html": "cb7b80029eeb0349c7054d9d5a0bdff0ba7252acaec09939c921210b2cecaf87",
+        "runtime/runtime.js": "09c9f6fc88a5494759dca6ec259aae4e4e10074bb7eed62966d8bcf1ddf12078",
+        "runtime/theme.js": "021d393948b25b63f69f7fe2c0f66c373a76161b68bad02af28ceae7f4349ab9",
+        "runtime/shell.css": "506c87cc5e3c324f9ff7f1edef179f31c035bb10f3cd5b1f85538fd243f1e376",
+        "runtime/locale.js": "46349672319be1ac5d5dad8acc10db2b7f4798319ecdf314332aec6fa00bd3f2",
+        "runtime/auth.js": "d47e7ad31229287edba15e81e2db3c87f4b6a361147e3ccf220d5a989891c9eb",
+        "nova-app.d.ts": "57166c0257bff32fe20f0870d6c92683eb2b15753f1e45c7f9ceee36da5097bf",
+        "nova-design.schema.json": "adec466c7735f9bb1929b68f1565a597c34981515064302c46614039b499c255"
+      }
+    },
+    "sources": {
+      "src/behaviors/fell-ramp-controls.js": "44605bf25145e5d0842564636d0c826e399d9897084ece4e84be9818cf6f3c40",
+      "src/styles/app.css": "9c0246cfabc5eeb426755e5c082de386d0aa2e2b07b25ab77b0adb6385bbb52a"
+    },
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://esridevbeijing.maps.arcgis.com",
+      "mapId": "output-08042172-424a-4803-82a5-31956d860b5a",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-12-02T03:03:06.358Z"
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": []
+  }
+}

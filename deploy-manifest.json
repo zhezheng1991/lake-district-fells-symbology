@@ -1,0 +1,20 @@
+{
+  "kind": "arcgis-nova-deployable-app",
+  "version": "0.2",
+  "generatedAt": "2026-12-02T03:03:06.358Z",
+  "title": "Lake District Fells Symbology",
+  "authMode": "public",
+  "entry": "index.html",
+  "sourceAppPath": "outputs/apps/2026-12-02T03-03-06-debce05d-6da5-466f-bc2c-d822240f7800/index.html",
+  "files": {
+    "app": "app.json",
+    "map": "map.json",
+    "runtime": "runtime/runtime.js",
+    "auth": "runtime/auth.js"
+  },
+  "sourceWorkspace": true,
+  "runtime": {
+    "build": "ee55d1477a1109bcc9924073d9ab6f5a4396c452b4c8b01dd4bb5c93cc6b8702",
+    "sdkVersion": "5.2.4"
+  }
+}
